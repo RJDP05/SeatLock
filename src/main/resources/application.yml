@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: SeatLock
+
+pricing:
+  fee-rate: "0.05"
+
