@@ -2,9 +2,7 @@ package com.rjdp.SeatLock.service;
 
 import com.rjdp.SeatLock.config.PricingProperties;
 import com.rjdp.SeatLock.dto.response.QuoteResponse;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
-
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 
@@ -17,10 +15,10 @@ public class PricingService {
         this.pricingProperties = pricingProperties;
     }
 
-    public QuoteResponse calculateQuote(BigDecimal basePriceInput, int seatsInput){
+    public QuoteResponse calculateQuote(BigDecimal basePrice, int seats){
 
         // baseAmount = basePrice * seats
-        BigDecimal baseAmount = basePriceInput.multiply(BigDecimal.valueOf(seatsInput))
+        BigDecimal baseAmount = basePrice.multiply(BigDecimal.valueOf(seats))
                 .setScale(2, RoundingMode.HALF_UP);
         // fee = baseAmount * feeRate
         BigDecimal fee = baseAmount.multiply(pricingProperties.feeRate())
