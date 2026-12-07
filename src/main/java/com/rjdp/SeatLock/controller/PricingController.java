@@ -20,7 +20,7 @@ public class PricingController {
         this.pricingService = pricingService;
     }
 
-    @GetMapping()
+    @GetMapping
     public QuoteResponse pricingQuote(@RequestParam @Positive BigDecimal basePrice, @RequestParam @Positive int seats) {
         return pricingService.calculateQuote(basePrice, seats);
     }
