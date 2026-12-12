@@ -1,4 +1,4 @@
-package com.rjdp.SeatLock;
+package com.rjdp.seatlock;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

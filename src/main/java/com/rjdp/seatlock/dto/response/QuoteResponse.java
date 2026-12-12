@@ -1,4 +1,4 @@
-package com.rjdp.SeatLock.dto.response;
+package com.rjdp.seatlock.dto.response;
 
 import java.math.BigDecimal;
 

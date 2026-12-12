@@ -1,4 +1,4 @@
-package com.rjdp.SeatLock.config;
+package com.rjdp.seatlock.common.config;
 
 import jakarta.validation.constraints.DecimalMax;
 import jakarta.validation.constraints.DecimalMin;

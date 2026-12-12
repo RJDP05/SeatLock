@@ -1,7 +1,7 @@
-package com.rjdp.SeatLock.controller;
+package com.rjdp.seatlock.pricing.controller;
 
-import com.rjdp.SeatLock.dto.response.QuoteResponse;
-import com.rjdp.SeatLock.service.PricingService;
+import com.rjdp.seatlock.dto.response.QuoteResponse;
+import com.rjdp.seatlock.service.PricingService;
 import jakarta.validation.constraints.Positive;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
