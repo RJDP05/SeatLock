@@ -1,7 +1,7 @@
-package com.rjdp.SeatLock.service;
+package com.rjdp.seatlock.service;
 
-import com.rjdp.SeatLock.config.PricingProperties;
-import com.rjdp.SeatLock.dto.response.QuoteResponse;
+import com.rjdp.seatlock.common.config.PricingProperties;
+import com.rjdp.seatlock.dto.response.QuoteResponse;
 import org.springframework.stereotype.Service;
 import java.math.BigDecimal;
 import java.math.RoundingMode;

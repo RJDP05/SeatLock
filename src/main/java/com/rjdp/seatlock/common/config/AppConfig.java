@@ -1,4 +1,4 @@
-package com.rjdp.SeatLock.config;
+package com.rjdp.seatlock.common.config;
 
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Configuration;
